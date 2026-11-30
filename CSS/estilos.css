@@ -209,7 +209,12 @@ button {
   max-width: 350px;
   margin: 0 auto;
 }
-
+.agotado {
+  opacity: 0.5;
+}
+.destacado {
+  border: 2px solid var(--color-primario);
+}
 /* ===== Pie ===== */
 footer {
   background-color: #0f172a;
