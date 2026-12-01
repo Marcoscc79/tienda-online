@@ -4,12 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tienda Virtual | Contacto</title>
-    <link rel="stylesheet" href="CSS/estilos.css" />
+    <meta
+      name="description"
+      content="Contactá a Tienda Virtual: consultas sobre productos y reclamos. Respondemos en 24 horas."
+    />
+    <link rel="icon" href="img/logo.png" />
+    <link rel="stylesheet" href="css/estilos.css" />
   </head>
   <body>
     <header>
       <div class="barra">
-        <h1 class="logo">Tienda Virtual</h1>
+        <p class="logo">Tienda Virtual</p>
         <nav>
           <ul class="menu">
             <li><a href="index.html">Inicio</a></li>
@@ -19,9 +24,10 @@
         </nav>
       </div>
     </header>
-    <div class="formulario">
+    <main class="formulario">
       <h1>Contacto</h1>
       <p>¿Tenés una consulta? Escribinos y te respondemos en 24 horas.</p>
+      <!-- Clase Eventos - Ejercicio 3: agregar id="form-contacto" al <form> -->
       <form action="#" method="post" class="formulario">
         <label for="nombre">Nombre completo</label>
         <input type="text" id="nombre" name="nombre" required minlength="3" />
@@ -37,12 +43,16 @@
         <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
         <button class="boton" type="submit">Enviar consulta</button>
       </form>
-    </div>
+      <!-- Ejercicio 3: acá se muestra la respuesta -->
+      <!-- <p id="respuesta"></p> -->
+    </main>
     <footer>
       <p>&copy; 2026 Tienda Virtual. Posadas, Misiones.</p>
       <address>
         <a href="mailto:hola@tiendavirtual.com">hola@tiendavirtual.com</a>
       </address>
     </footer>
+    <!-- Ejercicio 3: conectar el JavaScript -->
+    <!-- <script src="js/script.js" defer></script> -->
   </body>
 </html>

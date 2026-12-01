@@ -77,8 +77,10 @@ if (producto.stock === 0) {
 tarjeta.classList.add("agotado");
 }
 tarjeta.innerHTML = `
+<a href="producto.html">
 <img src="${producto.imagen}" alt="${producto.nombre}">
-<h3>${producto.nombre}</h3>
+</a>
+<h3><a href="producto.html">${producto.nombre}</a></h3>
 <p class="precio">${formatearPrecio(producto.precio)}</p>
 <p>${producto.stock > 0 ? "Stock: " + producto.stock : "Sin stock"}</p>
 <button class="boton" data-id="${producto.id}">Agregar al carrito</button>
@@ -87,3 +89,105 @@ contenedor.appendChild(tarjeta);
 });
 };
 mostrarProductos(productos);
+
+// =============================================
+// CLASE: EVENTOS
+// Para activar un ejercicio, borrar su /* y su */
+// =============================================
+
+// ----- Ejercicio 1: addEventListener (click en un botón) -----
+// Antes: descomentar el botón "comprar" en index.html
+/*
+const boton = document.querySelector("#comprar");
+
+if (boton) {
+  boton.addEventListener("click", () => {
+    console.log("¡Compraste!");
+  });
+}
+*/
+
+// ----- Ejercicio 2: el objeto event y event.target -----
+/*
+document.addEventListener("click", (event) => {
+  console.log(event.target); // el elemento exacto donde se hizo click
+  console.log(event.target.tagName); // "BUTTON", "H3", "IMG", etc.
+});
+*/
+
+// ----- Ejercicio 3: formulario de contacto y preventDefault -----
+// Antes:
+//  a) En contacto.html: agregar el id, y descomentar el <p> y el <script>
+//  b) Acá arriba, cambiar  mostrarProductos(productos);
+//     por  if (contenedor) mostrarProductos(productos);
+//     (en contacto.html no existe #lista-productos)
+/*
+const formulario = document.querySelector("#form-contacto");
+const respuesta = document.querySelector("#respuesta");
+
+if (formulario) {
+  formulario.addEventListener("submit", (event) => {
+    event.preventDefault(); // evita la recarga
+
+    const nombre = document.querySelector("#nombre").value;
+    respuesta.textContent = `Gracias, ${nombre}. Te contactamos pronto.`;
+    formulario.reset(); // vacía los campos
+  });
+}
+*/
+
+// ----- Ejercicio 4: búsqueda en tiempo real (evento input) -----
+// Antes: descomentar el div "filtros" en index.html
+/*
+const buscador = document.querySelector("#buscador");
+
+if (buscador) {
+  buscador.addEventListener("input", () => {
+    const texto = buscador.value.toLowerCase();
+
+    const resultado = productos.filter((p) =>
+      p.nombre.toLowerCase().includes(texto),
+    );
+
+    mostrarProductos(resultado);
+  });
+}
+*/
+
+// ----- Ejercicio 5: filtro por categoría (evento change) -----
+// Usa la constante "buscador" del ejercicio 4
+/*
+const selectCategoria = document.querySelector("#categoria");
+
+const aplicarFiltros = () => {
+  const texto = buscador.value.toLowerCase();
+  const categoria = selectCategoria.value;
+
+  const resultado = productos.filter((p) => {
+    const coincideTexto = p.nombre.toLowerCase().includes(texto);
+    const coincideCategoria =
+      categoria === "todas" || p.categoria === categoria;
+    return coincideTexto && coincideCategoria;
+  });
+
+  mostrarProductos(resultado);
+};
+
+if (selectCategoria) {
+  buscador.addEventListener("input", aplicarFiltros);
+  selectCategoria.addEventListener("change", aplicarFiltros);
+}
+*/
+
+// ----- Ejercicio 6: delegación de eventos (botones de las tarjetas) -----
+// Usa la constante "contenedor" que ya existe: no volver a declararla
+/*
+if (contenedor) {
+  contenedor.addEventListener("click", (event) => {
+    if (event.target.matches(".boton")) {
+      const id = Number(event.target.dataset.id); // lee data-id
+      console.log("Agregar producto", id);
+    }
+  });
+}
+*/
