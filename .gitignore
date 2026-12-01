@@ -1,0 +1,21 @@
+# Herramientas locales
+graft/
+.claude/
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# Dependencias, compilados y logs (para cuando se pase a React)
+node_modules/
+dist/
+*.log
