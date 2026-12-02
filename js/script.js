@@ -54,6 +54,14 @@ const productos = [
     categoria: "Accesorios",
     imagen: "https://placehold.co/300x200?text=Mochila",
   },
+  {
+    id: 4,
+    nombre: "Medias",
+    precio: 5000,
+    stock: 52,
+    categoria: "Accesorios",
+    imagen: "https://placehold.co/300x200?text=Medias"
+  }
 ];
 
 const disponibles = productos.filter((p) => p.stock > 0);
@@ -88,7 +96,7 @@ tarjeta.innerHTML = `
 contenedor.appendChild(tarjeta);
 });
 };
-mostrarProductos(productos);
+if (contenedor) mostrarProductos(productos);
 
 // =============================================
 // CLASE: EVENTOS
@@ -97,7 +105,7 @@ mostrarProductos(productos);
 
 // ----- Ejercicio 1: addEventListener (click en un botón) -----
 // Antes: descomentar el botón "comprar" en index.html
-/*
+
 const boton = document.querySelector("#comprar");
 
 if (boton) {
@@ -105,15 +113,15 @@ if (boton) {
     console.log("¡Compraste!");
   });
 }
-*/
+
 
 // ----- Ejercicio 2: el objeto event y event.target -----
-/*
+
 document.addEventListener("click", (event) => {
   console.log(event.target); // el elemento exacto donde se hizo click
   console.log(event.target.tagName); // "BUTTON", "H3", "IMG", etc.
 });
-*/
+
 
 // ----- Ejercicio 3: formulario de contacto y preventDefault -----
 // Antes:
@@ -121,7 +129,7 @@ document.addEventListener("click", (event) => {
 //  b) Acá arriba, cambiar  mostrarProductos(productos);
 //     por  if (contenedor) mostrarProductos(productos);
 //     (en contacto.html no existe #lista-productos)
-/*
+
 const formulario = document.querySelector("#form-contacto");
 const respuesta = document.querySelector("#respuesta");
 
@@ -130,15 +138,15 @@ if (formulario) {
     event.preventDefault(); // evita la recarga
 
     const nombre = document.querySelector("#nombre").value;
-    respuesta.textContent = `Gracias, ${nombre}. Te contactamos pronto.`;
+    respuesta.textContent = "Gracias " + nombre + " te esperamos pronto";
     formulario.reset(); // vacía los campos
   });
 }
-*/
+
 
 // ----- Ejercicio 4: búsqueda en tiempo real (evento input) -----
 // Antes: descomentar el div "filtros" en index.html
-/*
+
 const buscador = document.querySelector("#buscador");
 
 if (buscador) {
@@ -152,11 +160,11 @@ if (buscador) {
     mostrarProductos(resultado);
   });
 }
-*/
+
 
 // ----- Ejercicio 5: filtro por categoría (evento change) -----
 // Usa la constante "buscador" del ejercicio 4
-/*
+
 const selectCategoria = document.querySelector("#categoria");
 
 const aplicarFiltros = () => {
@@ -177,11 +185,11 @@ if (selectCategoria) {
   buscador.addEventListener("input", aplicarFiltros);
   selectCategoria.addEventListener("change", aplicarFiltros);
 }
-*/
+
 
 // ----- Ejercicio 6: delegación de eventos (botones de las tarjetas) -----
 // Usa la constante "contenedor" que ya existe: no volver a declararla
-/*
+
 if (contenedor) {
   contenedor.addEventListener("click", (event) => {
     if (event.target.matches(".boton")) {
@@ -190,4 +198,3 @@ if (contenedor) {
     }
   });
 }
-*/
