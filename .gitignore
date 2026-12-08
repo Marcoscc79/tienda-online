@@ -19,3 +19,6 @@ Thumbs.db
 node_modules/
 dist/
 *.log
+
+# Guías del docente
+PASO_A_PASO_CLASE_17.md
