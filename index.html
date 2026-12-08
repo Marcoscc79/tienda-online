@@ -26,6 +26,8 @@
             <li><a href="index.html">Inicio</a></li>
             <li><a href="contacto.html">Contacto</a></li>
             <li><a href="checkout.html">Finalizar compra</a></li>
+            <!-- Clase 16 - Ejercicio 3: contador del carrito en el menú -->
+            <li>Carrito (<span id="contador-carrito">0</span>)</li>
           </ul>
         </nav>
       </div>
@@ -147,6 +149,15 @@
       <section class="productos" id="lista-productos">
         
       </section>
+
+      <!-- Clase 16 - Ejercicios 3 y 5: el carrito (descomentar todo el bloque) -->
+     <aside id="carrito" class="carrito">
+        <h2>Tu carrito</h2>
+        <ul id="carrito-items"></ul>
+        <p>Total: <strong id="carrito-total">$0</strong></p>
+        <button id="vaciar-carrito" class="boton">Vaciar carrito</button>
+        <a href="checkout.html" class="boton">Finalizar compra</a>
+      </aside>
     </main>
     <footer>
       <p>&copy; 2026 Tienda Virtual. Posadas, Misiones.</p>

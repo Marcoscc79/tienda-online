@@ -254,3 +254,28 @@ footer {
     padding: 6rem 1rem;
   }
 }
+
+/* ===== 10. CARRITO (Clase 16) ===== */
+.carrito {
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 2px solid var(--color-primario);
+  border-radius: 8px;
+}
+.carrito ul {
+  list-style: none;
+  padding: 0;
+}
+.carrito li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.acciones-carrito {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}

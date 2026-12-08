@@ -26,7 +26,14 @@
     </header>
     <main class="formulario">
       <h1>Finalizar compra</h1>
-      <form action="#" method="post">
+      <!-- Clase 16 - Ejercicio 7: resumen del carrito (descomentar) -->
+      <section class="carrito">
+        <h2>Resumen de tu compra</h2>
+        <ul id="resumen-compra"></ul>
+        <p>Total: <strong id="resumen-total">$0</strong></p>
+      </section>
+      <!-- Clase 16 - Ejercicio 7: id usado por el JavaScript para confirmar la compra -->
+      <form action="#" method="post" id="form-checkout">
         <fieldset>
           <legend>Datos personales</legend>
           <label for="nombre">Nombre y apellido</label>
@@ -79,5 +86,7 @@
         <a href="mailto:hola@tiendavirtual.com">hola@tiendavirtual.com</a>
       </address>
     </footer>
+    <!-- Clase 16 - Ejercicio 7: conectar el JavaScript -->
+    <script src="js/script.js" defer></script>
   </body>
 </html>
